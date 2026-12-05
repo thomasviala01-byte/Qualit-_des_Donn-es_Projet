@@ -1,0 +1,24 @@
+# --- Secrets (RISQUE « fuite de données ») : ne JAMAIS les committer ---
+.env
+*.pem
+*.key
+
+# --- Environnements Python / Airflow ---
+.venv
+.venvAirflow
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# --- Données générées à l'exécution ---
+data/raw/
+data/staging/
+data/history/
+output/
+logs/
+airflow.db
+airflow-webserver.pid
+standalone_admin_password.txt
+.DS_Store
+airflow_home/
