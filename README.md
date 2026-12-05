@@ -1,4 +1,4 @@
-Analyse des risques d'une API de données judiciaires : le cas de Judilibre
+# Analyse des risques d'une API de données judiciaires : le cas de Judilibre
 Introduction
 
 Ce projet étudie les risques liés à l'utilisation d'une API de données judiciaires, en prenant pour cas d'étude Judilibre, l'API de la Cour de cassation qui donne accès aux décisions de justice en open data. Elle est exposée via la plateforme PISTE et renvoie ses réponses au format JSON.
