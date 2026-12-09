@@ -1,0 +1,35 @@
+# Airflow + serveur de mail de test (MailHog), le tout en une commande :  docker compose up
+#   Airflow : http://localhost:8080      MailHog (boîte de réception de test) : http://localhost:8025
+services:
+  mailhog:
+    image: mailhog/mailhog
+    ports:
+      - "1025:1025"   # SMTP
+      - "8025:8025"   # interface web
+
+  airflow:
+    image: apache/airflow:2.11.0
+    command: standalone          # base SQLite + scheduler + webserver : suffisant pour la démo
+    user: "${AIRFLOW_UID:-50000}:0"
+    env_file: .env               # les secrets viennent du .env local (jamais du dépôt)
+    environment:
+      PROJECT_DIR: /opt/airflow/project
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/project/dags
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      # SMTP utilisé par Airflow pour les alertes d'échec
+      AIRFLOW__SMTP__SMTP_HOST: mailhog
+      AIRFLOW__SMTP__SMTP_PORT: "1025"
+      AIRFLOW__SMTP__SMTP_STARTTLS: "False"
+      AIRFLOW__SMTP__SMTP_SSL: "False"
+      AIRFLOW__SMTP__SMTP_MAIL_FROM: airflow@example.local
+      # SMTP utilisé par notre tâche d'envoi du rapport
+      SMTP_HOST: mailhog
+      SMTP_PORT: "1025"
+      SMTP_STARTTLS: "false"
+      _PIP_ADDITIONAL_REQUIREMENTS: "pyarrow openpyxl requests-oauthlib python-dotenv"
+    volumes:
+      - .:/opt/airflow/project
+    ports:
+      - "8080:8080"
+    depends_on:
+      - mailhog

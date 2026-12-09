@@ -1,0 +1,176 @@
+[
+  {
+    "id": "64a1f0c8e5c3b2d1a0000001",
+    "numero_pourvoi": "22-12.345",
+    "date_decision": "2025-03-12",
+    "juridiction": "cc",
+    "chambre": "civ1",
+    "solution": "Cassation",
+    "themes": [
+      "Contrat",
+      "Vente"
+    ],
+    "extrait_ou_texte": "La cour d'appel a violé l'article 1103 du code civil en écartant la force obligatoire du contrat.",
+    "update_date": "2025-03-12",
+    "_position": 0
+  },
+  {
+    "id": "64a1f0c8e5c3b2d1a0000002",
+    "numero_pourvoi": "22-14.001",
+    "date_decision": "2025-05-21",
+    "juridiction": "cc",
+    "chambre": "civ1",
+    "solution": "Rejet",
+    "themes": [
+      "Responsabilité"
+    ],
+    "extrait_ou_texte": "Le moyen n'est pas fondé : la responsabilité du vendeur\nn'est pas engagée\ten l'absence de faute.",
+    "update_date": "2025-05-21",
+    "_position": 1
+  },
+  {
+    "id": "64a1f0c8e5c3b2d1a0000003",
+    "numero_pourvoi": "23-10.222",
+    "date_decision": "2025-06-04",
+    "juridiction": "cc",
+    "chambre": "civ2",
+    "solution": "Cassation partielle",
+    "themes": [
+      "Assurance",
+      "Accident"
+    ],
+    "extrait_ou_texte": "L'assureur ne peut opposer la déchéance de garantie sans démontrer un préjudice.",
+    "update_date": "2025-06-04",
+    "_position": 2
+  },
+  {
+    "id": "64a1f0c8e5c3b2d1a0000004",
+    "numero_pourvoi": "23-11.867",
+    "date_decision": "2025-09-18",
+    "juridiction": "cc",
+    "chambre": "civ3",
+    "solution": "Rejet",
+    "themes": [
+      "Bail",
+      "Loyer"
+    ],
+    "extrait_ou_texte": "Le preneur est tenu au paiement des loyers jusqu'à la restitution effective des lieux.",
+    "update_date": "2025-09-18",
+    "_position": 3
+  },
+  {
+    "id": "64a1f0c8e5c3b2d1a0000005",
+    "numero_pourvoi": "24-15.430",
+    "date_decision": "2025-10-02",
+    "juridiction": "cc",
+    "chambre": "comm",
+    "solution": "Cassation",
+    "themes": [
+      "Société",
+      "Concurrence"
+    ],
+    "extrait_ou_texte": "La clause de non-concurrence doit être limitée dans le temps et dans l'espace.",
+    "update_date": "2025-10-02",
+    "_position": 4
+  },
+  {
+    "id": "64a1f0c8e5c3b2d1a0000006",
+    "numero_pourvoi": "24-16.118",
+    "date_decision": "2025-11-26",
+    "juridiction": "cc",
+    "chambre": "comm",
+    "solution": "Rejet",
+    "themes": [
+      "Procédure collective"
+    ],
+    "extrait_ou_texte": "Le créancier n'a pas déclaré sa créance dans le délai légal.",
+    "update_date": "2025-11-26",
+    "_position": 5
+  },
+  {
+    "id": "64a1f0c8e5c3b2d1a0000007",
+    "numero_pourvoi": "24-13.500",
+    "date_decision": "2026-01-14",
+    "juridiction": "cc",
+    "chambre": "soc",
+    "solution": "Cassation",
+    "themes": [
+      "Licenciement",
+      "Travail"
+    ],
+    "extrait_ou_texte": "Le licenciement pour faute grave suppose des faits imputables au salarié et d'une gravité suffisante.",
+    "update_date": "2026-01-14",
+    "_position": 6
+  },
+  {
+    "id": "64a1f0c8e5c3b2d1a0000008",
+    "numero_pourvoi": "24-14.777",
+    "date_decision": "2026-03-05",
+    "juridiction": "cc",
+    "chambre": "soc",
+    "solution": "Rejet",
+    "themes": [
+      "Temps de travail"
+    ],
+    "extrait_ou_texte": "Les heures supplémentaires sont dues dès lors que l'employeur les a demandées implicitement.",
+    "update_date": "2026-03-05",
+    "_position": 7
+  },
+  {
+    "id": "64a1f0c8e5c3b2d1a0000009",
+    "numero_pourvoi": "25-81.020",
+    "date_decision": "2026-04-22",
+    "juridiction": "cc",
+    "chambre": "cr",
+    "solution": "Rejet",
+    "themes": [
+      "Procédure pénale"
+    ],
+    "extrait_ou_texte": "La chambre de l'instruction a exactement apprécié la régularité de la garde à vue.",
+    "update_date": "2026-04-22",
+    "_position": 8
+  },
+  {
+    "id": "64a1f0c8e5c3b2d1a0000010",
+    "numero_pourvoi": "25/04567",
+    "date_decision": "2026-06-10",
+    "juridiction": "ca",
+    "chambre": "ch_civile",
+    "solution": "Confirmation",
+    "themes": [
+      "Contrat",
+      "Consommation"
+    ],
+    "extrait_ou_texte": "Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ; Attendu que le contrat litigieux prévoyait une clause de révision du prix ;",
+    "update_date": "2026-06-10",
+    "_position": 9
+  },
+  {
+    "id": "64a1f0c8e5c3b2d1a0000011",
+    "numero_pourvoi": "25/07812",
+    "date_decision": "2026-09-03",
+    "juridiction": "ca",
+    "chambre": "ch_sociale",
+    "solution": "Infirmation",
+    "themes": [
+      "Travail"
+    ],
+    "extrait_ou_texte": "Le contrat de travail à durée déterminée est requalifié en contrat à durée indéterminée.",
+    "update_date": "2026-09-03",
+    "_position": 10
+  },
+  {
+    "id": "64a1f0c8e5c3b2d1a0000012",
+    "numero_pourvoi": "26/00231",
+    "date_decision": "2026-11-17",
+    "juridiction": "ca",
+    "chambre": "ch_civile",
+    "solution": "Confirmation",
+    "themes": [
+      "Copropriété"
+    ],
+    "extrait_ou_texte": "Les charges de copropriété sont réparties selon les tantièmes prévus au règlement.",
+    "update_date": "2026-11-17",
+    "_position": 11
+  }
+]

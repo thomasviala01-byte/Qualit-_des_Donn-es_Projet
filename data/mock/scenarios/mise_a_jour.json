@@ -1,0 +1,46 @@
+{
+  "description": "SUITE : lot SANS la base (1 nouvelle, 1 modifiée, 1 identique) — à lancer après un run 'base' pour prouver qu'aucun id historique n'est perdu",
+  "with_base": false,
+  "results": [
+    {
+      "id": "64a1f0c8e5c3b2d1a0000013",
+      "jurisdiction": "cc",
+      "chamber": "civ2",
+      "number": "26-10.999",
+      "decision_date": "2026-11-30",
+      "solution": "Rejet",
+      "themes": [
+        "Assurance"
+      ],
+      "summary": "Nouvelle décision apparue entre deux runs.",
+      "update_date": "2026-11-30"
+    },
+    {
+      "id": "64a1f0c8e5c3b2d1a0000004",
+      "jurisdiction": "cc",
+      "chamber": "civ3",
+      "number": "23-11.867",
+      "decision_date": "2025-09-18",
+      "solution": "Cassation",
+      "themes": [
+        "Bail",
+        "Loyer"
+      ],
+      "summary": "Le preneur est tenu au paiement des loyers jusqu'à la restitution effective des lieux.",
+      "update_date": "2026-12-01"
+    },
+    {
+      "id": "64a1f0c8e5c3b2d1a0000008",
+      "jurisdiction": "cc",
+      "chamber": "soc",
+      "number": "24-14.777",
+      "decision_date": "2026-03-05",
+      "solution": "Rejet",
+      "themes": [
+        "Temps de travail"
+      ],
+      "summary": "Les heures supplémentaires sont dues dès lors que l'employeur les a demandées implicitement.",
+      "update_date": "2026-03-05"
+    }
+  ]
+}
