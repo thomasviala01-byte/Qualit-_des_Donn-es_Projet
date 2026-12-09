@@ -1,0 +1,12 @@
+# Même principe que le TP3 : Airflow installé avec le fichier de contraintes officiel.
+# Python 3.12 (si Python 3.11, remplacer constraints-3.12.txt par constraints-3.11.txt)
+--constraint "https://raw.githubusercontent.com/apache/airflow/constraints-2.11.0/constraints-3.12.txt"
+apache-airflow==2.11.0
+pandas==2.1.4
+pyarrow==16.1.0
+openpyxl
+pydantic
+requests-oauthlib
+python-dotenv
+pytest
+aiosmtpd
