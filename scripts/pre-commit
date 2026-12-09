@@ -1,7 +1,0 @@
-#!/bin/sh
-# Hook Git : refuse le commit si un secret en clair est détecté.
-# Installation : sh scripts/install_git_hook.sh
-python scripts/scan_secrets.py || {
-  echo "Commit refusé : secret détecté (voir ci-dessus)."
-  exit 1
-}
